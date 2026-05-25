@@ -1,0 +1,6 @@
+{
+  "name": "بِلَّوْر: منظم المهام",
+  "description": "تطبيق متطور ومنظم للمهام اليومية بتصميم الزجاج السائل وتجربة مستخدم مذهلة وسلسة مع قاعدة بيانات محلية آمنة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

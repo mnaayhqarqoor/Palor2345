@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Outer glass hexagon diamond base -->
+    <path
+        android:pathData="M54,24 L84,41 L84,75 L54,92 L24,75 L24,41 Z"
+        android:strokeWidth="1.5"
+        android:strokeColor="#FFFFFF"
+        android:strokeAlpha="0.8">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="54"
+                android:startY="24"
+                android:endX="54"
+                android:endY="92"
+                android:type="linear">
+                <item android:color="#3D00F3FF" android:offset="0.0" />
+                <item android:color="#1A8E2DE2" android:offset="0.7" />
+                <item android:color="#0D000000" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Geometric inner crystal facets -->
+    <path
+        android:pathData="M54,24 L54,92"
+        android:strokeWidth="1.0"
+        android:strokeColor="#FFFFFF"
+        android:strokeAlpha="0.4"/>
+    <path
+        android:pathData="M24,41 L84,75"
+        android:strokeWidth="1.0"
+        android:strokeColor="#FFFFFF"
+        android:strokeAlpha="0.3"/>
+    <path
+        android:pathData="M24,75 L84,41"
+        android:strokeWidth="1.0"
+        android:strokeColor="#FFFFFF"
+        android:strokeAlpha="0.3"/>
+
+    <!-- Glowing magenta facet accent -->
+    <path
+        android:pathData="M54,24 L84,41 L54,58 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="54"
+                android:startY="24"
+                android:endX="84"
+                android:endY="58"
+                android:type="linear">
+                <item android:color="#77E91E63" android:offset="0.0" />
+                <item android:color="#00000000" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    
+    <!-- Glowing cyan facet accent -->
+    <path
+        android:pathData="M54,24 L24,41 L54,58 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="54"
+                android:startY="24"
+                android:endX="24"
+                android:endY="58"
+                android:type="linear">
+                <item android:color="#7700F3FF" android:offset="0.0" />
+                <item android:color="#00000000" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Super glossy check mark reflecting task organizer completion -->
+    <path
+        android:pathData="M38,56 L48,66 L70,42"
+        android:strokeWidth="6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeColor="#00F5A0"/>
+        
+    <path
+        android:pathData="M38,56 L48,66 L70,42"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeColor="#FFFFFF"/>
+</vector>
